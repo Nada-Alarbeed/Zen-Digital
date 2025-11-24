@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zen Digital</title>
+  <link href="./src/input.css" rel="stylesheet">
+  <link href="./src/output.css" rel="stylesheet">
+</head>
+
+<body  class="overflow-x-hidden w-full  ">
+  <div class="top-btn opacity-0 fixed bg-blue w-12 h-12 rounded-full right-10 bottom-10 cursor-pointer flex justify-center items-center  duration-500 hover:-translate-y-1 hover:bg-blue2  hover:shadow-lg  ">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" class="size-6 "><path fill="#ffffff" d="M201.4 105.4c12.5-12.5 32.8-12.5 45.3 0l192 192c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L224 173.3 54.6 342.6c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3l192-192z"/></svg>
+  </div>
+  <header class=" sticky w-full top-0 left-0 z-50 py-5 shadow-lg  ">
+    <div
+      class="center-container flex md:flex-row md:justify-between items-center p-2  max-[768px]:flex-col justify-center gap-5 ">
+      <div id="logo" class="flex justify-start items-center gap-2 ">
+        <span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" class="size-6 cursor-pointer">
+            <path fill="#ff006e"
+              d="M224.3-2.5c19.8-11.4 44.2-11.4 64 0L464.2 99c19.8 11.4 32 32.6 32 55.4l0 203c0 22.9-12.2 44-32 55.4L288.3 514.5c-19.8 11.4-44.2 11.4-64 0L48.5 413c-19.8-11.4-32-32.6-32-55.4l0-203c0-22.9 12.2-44 32-55.4L224.3-2.5zm207.8 360l0-166.1-143.8 83 0 166.1 143.8-83z" />
+          </svg></span>
+        <span class="text-blue font-bold text-2xl cursor-pointer ">Zen Digital</span>
+      </div>
+      <nav id="nav" class="hidden  md:block   ">
+        <ul class="flex justify-center items-center  gap-15">
+          <li id="Home"
+            class=" text-[1rem] font-semibold focus: border-none rounded-[.3rem]  px-4 py-2 cursor-pointer duration-500 hover:bg-blue hover:text-white ">Home </li>
+          <li id="Services" class=" text-[1rem] font-semibold focus: border-none rounded-[.3rem]  px-4 py-2 cursor-pointer duration-500 hover:bg-blue hover:text-white ">Services </li>
+          <li class="text-[1rem] font-semibold border-none rounded-[.3rem] bg-blue px-4 py-2">Get Started</li>
+        </ul>
+      </nav>
+      <span id="theme"><span id="iconMood"></span></span>
+
+      <div id="menu" class="block  md:hidden text-black "> <span id="icon"></span></div>
+    </div>
+    <ul id="mobileNav" class=" w-full text-center flex flex-col justify-center items-center h-screen gap-15 hidden">
+      <li id="Home2" class="text-2xl font-semibold cursor-pointer"><a href="#">Home</a></li>
+      <li id="Services2" class="text-2xl font-semibold cursor-pointer"><a href="#">Services</a></li>
+      <li class="text-2xl font-semibold bg-blue px-4 py-2 rounded"><a href="">Get Started</a></li>
+    </ul>
+  </header>
+
+  <section class="HomeSection">
+    <section class="mt-5  py-12">
+      <div class="center-container ">
+        <div class="flex justify-between items-center gap-1 flex-wrap ">
+          <div class=" lg:flex-[45%] flex flex-col gap-4  items-start flex-[100%] max-[768px]:text-center">
+            <h1 class="text-5xl text-blue font-bold lg:text-start  leading-tight sm:text-center md:text-center ">
+              Transform Your Digital Presence</h1>
+            <p class="text-[1.3rem]  lg:text-start leading-relaxed sm:text-center md:text-center">We create
+              stunning websites and digital experiences that help businesses grow and succeed in the modern world.</p>
+            <div class="lg:m-0 md:m-auto max-[768px]:m-auto  ">
+              <button
+                class="btn bg-blue duration-500 hover:-translate-y-1 hover:bg-blue-700  hover:shadow-lg cursor-pointer">Get
+                Started</button>
+              <button
+                class="btn bg-purple duration-500 hover:-translate-y-1 hover:bg-purple-700   hover:shadow-lg cursor-pointer">Learn
+                More</button>
+            </div>
+          </div>
+          <div
+            class="flex-[100%] lg:flex-[40%] bg-[linear-gradient(135deg,#3a86ff,#8338ec)] h-100  rounded-xl flex justify-center items-center gap-4">
+            <div><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512" class="size-20">
+                <path fill="#ffffff"
+                  d="M64 96c0-35.3 28.7-64 64-64l384 0c35.3 0 64 28.7 64 64l0 240-64 0 0-240-384 0 0 240-64 0 0-240zM0 403.2C0 392.6 8.6 384 19.2 384l601.6 0c10.6 0 19.2 8.6 19.2 19.2 0 42.4-34.4 76.8-76.8 76.8L76.8 480C34.4 480 0 445.6 0 403.2zM281 209l-31 31 31 31c9.4 9.4 9.4 24.6 0 33.9s-24.6 9.4-33.9 0l-48-48c-9.4-9.4-9.4-24.6 0-33.9l48-48c9.4-9.4 24.6-9.4 33.9 0s9.4 24.6 0 33.9zM393 175l48 48c9.4 9.4 9.4 24.6 0 33.9l-48 48c-9.4 9.4-24.6 9.4-33.9 0s-9.4-24.6 0-33.9l31-31-31-31c-9.4-9.4-9.4-24.6 0-33.9s24.6-9.4 33.9 0z" />
+              </svg></div>
+            <span class="text-white text-2xl">Digital Solutions</span>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class=" py-12">
+      <div class="center-container">
+
+        <div class="text-center text-blue text-4xl font-bold mb-7">Why Choose Us</div>
+        <p class="text-center  text-[1.2rem] mb-14">We deliver exceptional results through our unique approach
+        </p>
+        <div  class="  grid lg:grid-cols-3 md:grid-cols-2 sm:grid-cols-1  gap-8  ">
+          <div
+            class=" card  flex flex-col justify-center items-center gap-5 style-border  shadow-lg  duration-300 hover:-translate-y-8 sm:text-center ">
+            <div class="flex justify-center items-center  w-[70px] h-[70px] rounded-full bg-blue-500/10"><svg
+                xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512" class="size-8 ">
+                <path fill="#3a86ff"
+                  d="M292.9 384c7.3-22.3 21.9-42.5 38.4-59.9 32.7-34.4 52.7-80.9 52.7-132.1 0-106-86-192-192-192S0 86 0 192c0 51.2 20 97.7 52.7 132.1 16.5 17.4 31.2 37.6 38.4 59.9l201.7 0zM288 432l-192 0 0 16c0 44.2 35.8 80 80 80l32 0c44.2 0 80-35.8 80-80l0-16zM184 112c-39.8 0-72 32.2-72 72 0 13.3-10.7 24-24 24s-24-10.7-24-24c0-66.3 53.7-120 120-120 13.3 0 24 10.7 24 24s-10.7 24-24 24z" />
+              </svg></div>
+
+            <h1 class="textMDark text-2xl text-black font-bold">Innovative Solutions</h1>
+            <p class=" text-center text-[1.1rem]  max-w-[85%] ">We create cutting-edge solutions tailored to
+              your business needs and goals.</p>
+          </div>
+
+          <div
+            class=" card flex flex-col justify-center items-center gap-5 style-border  shadow-lg  duration-300 hover:-translate-y-8 sm:text-center ">
+            <div class="flex justify-center items-center w-[70px] h-[70px] rounded-full bg-blue-500/10"><svg
+                xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" class="size-8 ">
+                <path fill="#3a86ff"
+                  d="M128 320L24.5 320c-24.9 0-40.2-27.1-27.4-48.5L50 183.3C58.7 168.8 74.3 160 91.2 160l95 0c76.1-128.9 189.6-135.4 265.5-124.3 12.8 1.9 22.8 11.9 24.6 24.6 11.1 75.9 4.6 189.4-124.3 265.5l0 95c0 16.9-8.8 32.5-23.3 41.2l-88.2 52.9c-21.3 12.8-48.5-2.6-48.5-27.4L192 384c0-35.3-28.7-64-64-64l-.1 0zM400 160a48 48 0 1 0 -96 0 48 48 0 1 0 96 0z" />
+              </svg></div>
+
+            <h1 class="textMDark text-2xl text-black font-bold">Fast Delivery </h1>
+            <p class="text-center text-[1.1rem]  max-w-[85%] ">We understand time is money and deliver
+              projects on time without compromising quality.</p>
+          </div>
+
+          <div
+            class=" card flex flex-col justify-center items-center gap-5 style-border  shadow-lg  duration-300 hover:-translate-y-8 sm:text-center ">
+            <div class="flex justify-center items-center w-[70px] h-[70px] rounded-full bg-blue-500/10"><svg
+                xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" class="size-8 ">
+                <path fill="#3a86ff"
+                  d="M224 64c-79 0-144.7 57.3-157.7 132.7 9.3-3 19.3-4.7 29.7-4.7l16 0c26.5 0 48 21.5 48 48l0 96c0 26.5-21.5 48-48 48l-16 0c-53 0-96-43-96-96l0-64C0 100.3 100.3 0 224 0S448 100.3 448 224l0 168.1c0 66.3-53.8 120-120.1 120l-87.9-.1-32 0c-26.5 0-48-21.5-48-48s21.5-48 48-48l32 0c26.5 0 48 21.5 48 48l0 0 40 0c39.8 0 72-32.2 72-72l0-20.9c-14.1 8.2-30.5 12.8-48 12.8l-16 0c-26.5 0-48-21.5-48-48l0-96c0-26.5 21.5-48 48-48l16 0c10.4 0 20.3 1.6 29.7 4.7-13-75.3-78.6-132.7-157.7-132.7z" />
+              </svg></div>
+
+            <h1 class="textMDark text-2xl text-black font-bold"> 24/7 Support </h1>
+            <p class="text-center text-[1.1rem]  max-w-[85%] ">Our dedicated support team is always available
+              to help you with any issues.</p>
+          </div>
+
+        </div>
+
+    </section>
+    <section class=" py-12">
+      <div  class="center-container  ">
+        <div  class="card slides  " ></div>
+        <div class=" card dots flex justify-center items-center gap-3 pb-8 cursor-pointer "></div>
+      </div>
+    </section>
+
+  </section>
+
+  <section class="ServicesSection ">
+    <section class="mt-5  py-12">
+      <div class="center-container ">
+        <div class="text-center">
+          <h3 class=" text-blue text-4xl font-bold mb-7">Our Services</h3>
+          <p class=" text-[1.2rem] mb-14">Comprehensive solutions to grow your business</p>
+        </div>
+        <div class="grid lg:grid-cols-3 md:grid-cols-2 sm:grid-cols-1 gap-8">
+          <div class=" style-border-services ">
+            <div class="bg-blue  h-50 w-full flex justify-center items-center "><svg xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 576 512" class="size-8">
+                <path fill="#ffffff"
+                  d="M360.8 1.2c-17-4.9-34.7 5-39.6 22l-128 448c-4.9 17 5 34.7 22 39.6s34.7-5 39.6-22l128-448c4.9-17-5-34.7-22-39.6zm64.6 136.1c-12.5 12.5-12.5 32.8 0 45.3l73.4 73.4-73.4 73.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l96-96c12.5-12.5 12.5-32.8 0-45.3l-96-96c-12.5-12.5-32.8-12.5-45.3 0zm-274.7 0c-12.5-12.5-32.8-12.5-45.3 0l-96 96c-12.5 12.5-12.5 32.8 0 45.3l96 96c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L77.3 256 150.6 182.6c12.5-12.5 12.5-32.8 0-45.3z" />
+              </svg>
+            </div>
+            <div class="card flex flex-col justify-center items-start gap-8 p-8">
+              <h3 class="textMDark text-2xl text-black font-bold">Web Development</h3>
+              <p class=" text-[1.1rem]  w-fit ">Custom websites and web applications built with the latest
+                technologies and best practices.</p>
+
+              <button
+                class="btn bg-blue duration-500 hover:-translate-y-1 hover:bg-blue-700  hover:shadow-lg cursor-pointer">Learn
+                More</button>
+            </div>
+          </div>
+
+          <div class=" style-border-services ">
+            <div class="bg-blue  h-50 w-full flex justify-center items-center "><svg xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 576 512" class="size-8">
+                <path fill="#ffffff"
+                  d="M480.5 10.3L259.1 158c-29.1 19.4-47.6 50.9-50.6 85.3 62.3 12.8 111.4 61.9 124.3 124.3 34.5-3 65.9-21.5 85.3-50.6L565.7 95.5c6.7-10.1 10.3-21.9 10.3-34.1 0-33.9-27.5-61.4-61.4-61.4-12.1 0-24 3.6-34.1 10.3zM288 400c0-61.9-50.1-112-112-112S64 338.1 64 400c0 3.9 .2 7.8 .6 11.6 1.8 17.5-10.2 36.4-27.8 36.4L32 448c-17.7 0-32 14.3-32 32s14.3 32 32 32l144 0c61.9 0 112-50.1 112-112z" />
+              </svg></div>
+            <div class="card flex flex-col justify-center items-start gap-8 p-8">
+              <h3 class="textMDark text-2xl text-black font-bold">UI/UX Design </h3>
+              <p class=" text-[1.1rem]  w-fit ">Beautiful and intuitive user interfaces that enhance user
+                experience and drive engagement.</p>
+
+              <button
+                class="btn bg-blue duration-500 hover:-translate-y-1 hover:bg-blue-700  hover:shadow-lg cursor-pointer">Learn
+                More</button>
+            </div>
+          </div>
+
+          <div class=" style-border-services ">
+            <div class="bg-blue  h-50 w-full flex justify-center items-center "><svg xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 512 512" class="size-8">
+                <path fill="#ffffff"
+                  d="M64 64c0-17.7-14.3-32-32-32S0 46.3 0 64L0 400c0 44.2 35.8 80 80 80l400 0c17.7 0 32-14.3 32-32s-14.3-32-32-32L80 416c-8.8 0-16-7.2-16-16L64 64zm406.6 86.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L320 210.7 262.6 153.4c-12.5-12.5-32.8-12.5-45.3 0l-96 96c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l73.4-73.4 57.4 57.4c12.5 12.5 32.8 12.5 45.3 0l128-128z" />
+              </svg></div>
+            <div class="card flex flex-col justify-center items-start gap-8 p-8">
+              <h3 class="textMDark text-2xl text-black font-bold">Digital Marketing</h3>
+              <p class=" text-[1.1rem]  w-fit ">Strategic marketing campaigns to increase your online
+                visibility and attract more customers.</p>
+
+              <button
+                class="btn bg-blue duration-500 hover:-translate-y-1 hover:bg-blue-700  hover:shadow-lg cursor-pointer">Learn
+                More</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section>
+    <section class="mt-5  py-12">
+      <div class="center-container">
+        <div class="text-center">
+          <h3 class="text-blue text-4xl font-bold mb-7">Our Portfolio</h3>
+          <p class=" text-[1.2rem] mb-14">Check out some of our recent work</p>
+        </div>
+        <div class="grid lg:grid-cols-3 md:grid-cols-2 sm:grid-cols-1 gap-8  ">
+          <div class=" bg-white card style-border-services">
+            <div class="cardGray   h-50 w-full flex justify-center items-center ">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512" class="size-7">
+                <path fill="#3a86ff"
+                  d="M24-16C10.7-16 0-5.3 0 8S10.7 32 24 32l45.3 0c3.9 0 7.2 2.8 7.9 6.6l52.1 286.3c6.2 34.2 36 59.1 70.8 59.1L456 384c13.3 0 24-10.7 24-24s-10.7-24-24-24l-255.9 0c-11.6 0-21.5-8.3-23.6-19.7l-5.1-28.3 303.6 0c30.8 0 57.2-21.9 62.9-52.2L568.9 69.9C572.6 50.2 557.5 32 537.4 32l-412.7 0-.4-2c-4.8-26.6-28-46-55.1-46L24-16zM208 512a48 48 0 1 0 0-96 48 48 0 1 0 0 96zm224 0a48 48 0 1 0 0-96 48 48 0 1 0 0 96z" />
+              </svg>
+            </div>
+            <div class="flex flex-col justify-center items-start gap-5 p-5">
+              <h4 class="textMDark text-2xl text-black font-bold">E-Commerce Website</h4>
+              <p class=" text-[1.1rem]  w-fit "> Web Development</p>
+            </div>
+            <div class="flex justify-between gap-5 p-5  ">
+              <button
+                class="btn-Portfolio bg-blue duration-500 hover:-translate-y-1 hover:bg-blue-700  hover:shadow-lg cursor-pointer">View
+                Details</button>
+              <button
+                class="btn-Portfolio bg-purple duration-500 hover:-translate-y-1 hover:bg-purple-700   hover:shadow-lg cursor-pointer">
+                Delete</button>
+            </div>
+          </div>
+
+          <div class=" bg-white card style-border-services">
+            <div class="cardGray  h-50 w-full flex justify-center items-center ">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512" class="size-7">
+                <path fill="#3a86ff"
+                  d="M16 64C16 28.7 44.7 0 80 0L304 0c35.3 0 64 28.7 64 64l0 384c0 35.3-28.7 64-64 64L80 512c-35.3 0-64-28.7-64-64L16 64zm64 0l0 304 224 0 0-304-224 0zM192 472c17.7 0 32-14.3 32-32s-14.3-32-32-32-32 14.3-32 32 14.3 32 32 32z" />
+              </svg>
+            </div>
+            <div class="flex flex-col justify-center items-start gap-5 p-5">
+              <h4 class="textMDark text-2xl text-black font-bold">Mobile App UI</h4>
+              <p class=" text-[1.1rem]  w-fit "> UI/UX Design</p>
+            </div>
+            <div class="flex justify-between  gap-5 p-5 ">
+              <button
+                class="btn-Portfolio bg-blue duration-500 hover:-translate-y-1 hover:bg-blue-700  hover:shadow-lg cursor-pointer">View
+                Details</button>
+              <button
+                class="btn-Portfolio bg-purple duration-500 hover:-translate-y-1 hover:bg-purple-700   hover:shadow-lg cursor-pointer">
+                Delete</button>
+            </div>
+          </div>
+
+
+          <div class=" bg-white card style-border-services">
+            <div class="cardGray  h-50 w-full flex justify-center items-center ">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" class="size-7">
+                <path fill="#3a86ff"
+                  d="M512 256c0 .9 0 1.8 0 2.7-.4 36.5-33.6 61.3-70.1 61.3L344 320c-26.5 0-48 21.5-48 48 0 3.4 .4 6.7 1 9.9 2.1 10.2 6.5 20 10.8 29.9 6.1 13.8 12.1 27.5 12.1 42 0 31.8-21.6 60.7-53.4 62-3.5 .1-7 .2-10.6 .2-141.4 0-256-114.6-256-256S114.6 0 256 0 512 114.6 512 256zM128 288a32 32 0 1 0 -64 0 32 32 0 1 0 64 0zm0-96a32 32 0 1 0 0-64 32 32 0 1 0 0 64zM288 96a32 32 0 1 0 -64 0 32 32 0 1 0 64 0zm96 96a32 32 0 1 0 0-64 32 32 0 1 0 0 64z" />
+              </svg>
+            </div>
+            <div class="flex flex-col justify-center items-start gap-5 p-5">
+              <h4 class="textMDark text-2xl text-black font-bold">Brand Identity</h4>
+              <p class=" text-[1.1rem]  w-fit "> Branding</p>
+            </div>
+            <div class="flex justify-between  gap-5 p-5 ">
+              <button
+                class="btn-Portfolio bg-blue duration-500 hover:-translate-y-1 hover:bg-blue-700  hover:shadow-lg cursor-pointer">View
+                Details</button>
+              <button
+                class="btn-Portfolio bg-purple duration-500 hover:-translate-y-1 hover:bg-purple-700   hover:shadow-lg cursor-pointer">
+                Delete</button>
+            </div>
+          </div>
+
+
+          <div class=" bg-white card style-border-services">
+            <div class="cardGray  h-50 w-full flex justify-center items-center ">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" class="size-7">
+                <path fill="#3a86ff"
+                  d="M64 64c0-17.7-14.3-32-32-32S0 46.3 0 64L0 400c0 44.2 35.8 80 80 80l400 0c17.7 0 32-14.3 32-32s-14.3-32-32-32L80 416c-8.8 0-16-7.2-16-16L64 64zm406.6 86.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L320 210.7 262.6 153.4c-12.5-12.5-32.8-12.5-45.3 0l-96 96c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l73.4-73.4 57.4 57.4c12.5 12.5 32.8 12.5 45.3 0l128-128z" />
+              </svg>
+            </div>
+            <div class="flex flex-col justify-center items-start gap-5 p-5">
+              <h4 class="textMDark text-2xl text-black font-bold">SEO Campaign</h4>
+              <p class=" text-[1.1rem]  w-fit "> Digital Marketing</p>
+            </div>
+            <div class="flex justify-between  gap-5 p-5 ">
+              <button
+                class="btn-Portfolio bg-blue duration-500 hover:-translate-y-1 hover:bg-blue-700  hover:shadow-lg cursor-pointer">View
+                Details</button>
+              <button
+                class="btn-Portfolio bg-purple duration-500 hover:-translate-y-1 hover:bg-purple-700   hover:shadow-lg cursor-pointer">
+                Delete</button>
+            </div>
+          </div>
+
+
+          <div class=" bg-white card style-border-services">
+            <div class="cardGray  h-50 w-full flex justify-center items-center ">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" class="size-7">
+                <path fill="#3a86ff"
+                  d="M200 48l112 0c4.4 0 8 3.6 8 8l0 40-128 0 0-40c0-4.4 3.6-8 8-8zm-56 8l0 40-80 0C28.7 96 0 124.7 0 160l0 96 512 0 0-96c0-35.3-28.7-64-64-64l-80 0 0-40c0-30.9-25.1-56-56-56L200 0c-30.9 0-56 25.1-56 56zM512 304l-192 0 0 16c0 17.7-14.3 32-32 32l-64 0c-17.7 0-32-14.3-32-32l0-16-192 0 0 112c0 35.3 28.7 64 64 64l384 0c35.3 0 64-28.7 64-64l0-112z" />
+              </svg>
+            </div>
+            <div class="flex flex-col justify-center items-start gap-5 p-5">
+              <h4 class="textMDark text-2xl text-black font-bold">Business Platform</h4>
+              <p class=" text-[1.1rem]  w-fit ">Web Development</p>
+            </div>
+            <div class="flex justify-between  gap-5 p-5 ">
+              <button
+                class="btn-Portfolio bg-blue duration-500 hover:-translate-y-1 hover:bg-blue-700  hover:shadow-lg cursor-pointer">View
+                Details</button>
+              <button
+                class="btn-Portfolio bg-purple duration-500 hover:-translate-y-1 hover:bg-purple-700   hover:shadow-lg cursor-pointer">
+                Delete</button>
+            </div>
+          </div>
+
+
+          <div class=" bg-white card style-border-services">
+            <div class="cardGray  h-50 w-full flex justify-center items-center ">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" class="size-7">
+                <path fill="#3a86ff"
+                  d="M214.7 .7c17.3 3.7 28.3 20.7 24.6 38l-19.1 89.3 126.5 0 22-102.7C372.4 8 389.4-3 406.7 .7s28.3 20.7 24.6 38L412.2 128 480 128c17.7 0 32 14.3 32 32s-14.3 32-32 32l-81.6 0-27.4 128 67.8 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-81.6 0-22 102.7c-3.7 17.3-20.7 28.3-38 24.6s-28.3-20.7-24.6-38l19.1-89.3-126.5 0-22 102.7c-3.7 17.3-20.7 28.3-38 24.6s-28.3-20.7-24.6-38L99.8 384 32 384c-17.7 0-32-14.3-32-32s14.3-32 32-32l81.6 0 27.4-128-67.8 0c-17.7 0-32-14.3-32-32s14.3-32 32-32l81.6 0 22-102.7C180.4 8 197.4-3 214.7 .7zM206.4 192l-27.4 128 126.5 0 27.4-128-126.5 0z" />
+              </svg>
+            </div>
+            <div class="flex flex-col justify-center items-start gap-5 p-5">
+              <h4 class="textMDark text-2xl text-black font-bold">Social Media Strategy</h4>
+              <p class=" text-[1.1rem]  w-fit ">Digital Marketing</p>
+            </div>
+            <div class="flex justify-between  gap-5 p-5 ">
+              <button
+                class="btn-Portfolio bg-blue duration-500 hover:-translate-y-1 hover:bg-blue-700  hover:shadow-lg cursor-pointer">View
+                Details</button>
+              <button
+                class="btn-Portfolio bg-purple duration-500 hover:-translate-y-1 hover:bg-purple-700   hover:shadow-lg cursor-pointer">
+                Delete</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section>
+    <section class="mt-5  py-12">
+        <div class="text-center">
+          <h3 class="text-blue text-4xl font-bold mb-7">Get In Touch</h3>
+          <p class=" text-[1.2rem] mb-14">Ready to start your project? Contact us today!</p>
+        </div>
+        <form action="" class="card bg-white lg:w-[40%]  p-8 rounded-lg  m-auto max-[1025px]:w-[70%] shadow-lg">
+          <div>
+            <label for="name" class="textMDark  font-semibold">Full Name</label>
+            <input type="text" id="name" required class="w-full border border-gray-w p-3 rounded-[.4rem] my-3  label bg-white ">
+          </div>
+          <div>
+            <label for="email" class="textMDark  font-semibold">Email Address</label>
+            <input type="email" id="email" required
+              class="w-full border border-gray-w p-3 rounded-[.4rem] my-3  label bg-white ">
+          </div>
+          <div>
+            <label for="services" class="textMDark  font-semibold">Service Interested In</label>
+            <select id="services" class="w-full border border-gray-w p-3 rounded-[.4rem] my-3  label bg-white">
+              <option value="web-development">Web Development </option>
+              <option value="ui-ux"> UI/UX Design</option>
+              <option value="digital-marketing"> Digital Marketing</option>
+              <option value="other"> Other</option>
+            </select>
+          </div>
+          <div>
+            <label for="message" class="textMDark font-semibold">Message</label>
+            <textarea id="message" rows="5" required
+              class="w-full border border-gray-w p-3 rounded-[.4rem] my-3  label bg-white"></textarea>
+          </div>
+          <button type="submit"
+            class="btn-Portfolio bg-blue duration-500 hover:-translate-y-1 hover:bg-blue-700  hover:shadow-lg cursor-pointer">Send
+            Message </button>
+        </form>
+    </section>
+  </section>
+
+  <footer  class=" py-12">
+    <div class="center-container">
+      <div>
+        <div class="grid footer-grid  gap-5">
+
+          <div class="flex flex-col gap-7">
+            <h3 class="text-white font-bold text-xl relative w-fit">Zen Digital </h3>
+            <p class=" text-[1.2rem]">Transforming businesses with innovative digital solutions since 2010.
+            </p>
+            <div>
+              <ul class="flex items-center gap-4">
+                <li
+                  class="w-10 h-10 rounded-full bg-gray relative flex justify-center items-center duration-300 hover:bg-blue hover:-translate-y-1">
+                  <a href="" class="absolute  flex justify-center items-center ">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512" class="w-5 h-5 relative">
+                      <path fill="#ffffff"
+                        d="M80 299.3l0 212.7 116 0 0-212.7 86.5 0 18-97.8-104.5 0 0-34.6c0-51.7 20.3-71.5 72.7-71.5 16.3 0 29.4 .4 37 1.2l0-88.7C291.4 4 256.4 0 236.2 0 129.3 0 80 50.5 80 159.4l0 42.1-66 0 0 97.8 66 0z">
+                    </svg>
+                    <span class="w-4 h-[.1rem] bg-white absolute bottom-0"></span>
+                  </a>
+                </li>
+
+                <li
+                  class="w-10 h-10 rounded-full bg-gray relative flex justify-center items-center duration-300 hover:bg-blue hover:-translate-y-1">
+                  <a href="" class="absolute  flex justify-center items-center  "><svg
+                      xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" class="w-5 h-5">
+                      <path fill="#ffffff"
+                        d="M459.4 151.7c.3 4.5 .3 9.1 .3 13.6 0 138.7-105.6 298.6-298.6 298.6-59.5 0-114.7-17.2-161.1-47.1 8.4 1 16.6 1.3 25.3 1.3 49.1 0 94.2-16.6 130.3-44.8-46.1-1-84.8-31.2-98.1-72.8 6.5 1 13 1.6 19.8 1.6 9.4 0 18.8-1.3 27.6-3.6-48.1-9.7-84.1-52-84.1-103l0-1.3c14 7.8 30.2 12.7 47.4 13.3-28.3-18.8-46.8-51-46.8-87.4 0-19.5 5.2-37.4 14.3-53 51.7 63.7 129.3 105.3 216.4 109.8-1.6-7.8-2.6-15.9-2.6-24 0-57.8 46.8-104.9 104.9-104.9 30.2 0 57.5 12.7 76.7 33.1 23.7-4.5 46.5-13.3 66.6-25.3-7.8 24.4-24.4 44.8-46.1 57.8 21.1-2.3 41.6-8.1 60.4-16.2-14.3 20.8-32.2 39.3-52.6 54.3z" />
+                    </svg>
+                    <span class="w-4 h-[.1rem] bg-white absolute bottom-0"></span>
+
+                  </a>
+                </li>
+                <li
+                  class="w-10 h-10 rounded-full bg-gray relative flex justify-center items-center duration-300 hover:bg-blue hover:-translate-y-1">
+                  <a href="" class="absolute  flex justify-center items-center "><svg xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 448 512" class="w-5 h-5">
+                      <path fill="#ffffff"
+                        d="M224.3 141a115 115 0 1 0 -.6 230 115 115 0 1 0 .6-230zm-.6 40.4a74.6 74.6 0 1 1 .6 149.2 74.6 74.6 0 1 1 -.6-149.2zm93.4-45.1a26.8 26.8 0 1 1 53.6 0 26.8 26.8 0 1 1 -53.6 0zm129.7 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM399 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z" />
+                    </svg>
+                    <span class="w-4 h-[.1rem] bg-white absolute bottom-0"></span>
+
+                  </a>
+
+                </li>
+                <li
+                  class="w-10 h-10 rounded-full bg-gray relative flex justify-center items-center  duration-300 hover:bg-blue hover:-translate-y-1">
+                  <a href="" class="absolute  flex justify-center items-center ">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" class="w-5 h-5 ">
+                      <path fill="#ffffff"
+                        d="M100.3 448l-92.9 0 0-299.1 92.9 0 0 299.1zM53.8 108.1C24.1 108.1 0 83.5 0 53.8 0 39.5 5.7 25.9 15.8 15.8s23.8-15.8 38-15.8 27.9 5.7 38 15.8 15.8 23.8 15.8 38c0 29.7-24.1 54.3-53.8 54.3zM447.9 448l-92.7 0 0-145.6c0-34.7-.7-79.2-48.3-79.2-48.3 0-55.7 37.7-55.7 76.7l0 148.1-92.8 0 0-299.1 89.1 0 0 40.8 1.3 0c12.4-23.5 42.7-48.3 87.9-48.3 94 0 111.3 61.9 111.3 142.3l0 164.3-.1 0z" />
+                    </svg>
+                    <span class="w-4 h-[.1rem] bg-white absolute bottom-0"></span>
+
+                  </a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="flex flex-col gap-7">
+            <h3 class="text-white font-bold text-xl relative w-fit">Quick Links</h3>
+            <ul class=" flex flex-col gap-3">
+              <li class="text-gray-w duration-300  hover:text-white cursor-pointer"><a href=""></a>Home</li>
+              <li class="text-gray-w duration-300  hover:text-white cursor-pointer"><a href=""></a>Services</li>
+              <li class="text-gray-w duration-300  hover:text-white cursor-pointer"><a href=""></a>About Us</li>
+              <li class="text-gray-w duration-300  hover:text-white cursor-pointer"><a href=""></a>Portfolio</li>
+              <li class="text-gray-w duration-300  hover:text-white cursor-pointer"><a href=""></a>Contact</li>
+            </ul>
+          </div>
+          <div class="flex flex-col justify-start gap-7">
+            <h3 class="text-white font-bold text-xl relative w-fit"> Services</h3>
+
+            <ul class=" flex flex-col gap-3">
+              <li class="text-gray-w duration-300 hover:text-white cursor-pointer"><a href=""></a>Web Development</li>
+              <li class="text-gray-w duration-300 hover:text-white cursor-pointer"><a href=""></a>UI/UX Design</li>
+              <li class="text-gray-w duration-300 hover:text-white cursor-pointer"><a href=""></a>Digital Marketing</li>
+              <li class="text-gray-w duration-300 hover:text-white cursor-pointer"><a href=""></a>Branding</li>
+              <li class="text-gray-w duration-300 hover:text-white cursor-pointer"><a href=""></a>Consulting</li>
+            </ul>
+          </div>
+          <div class="flex flex-col gap-7">
+            <h3 class="text-white font-bold text-xl relative w-fit">Contact Info </h3>
+            <nav>
+              <ul class="flex flex-col justify-between items-start gap-3">
+                <li class="flex justify-center items-center gap-1">
+                  <div>
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512 " class="size-4">
+                      <path fill="#ffffff"
+                        d="M172.268 501.67C26.97 291.031 0 269.413 0 192 0 85.961 85.961 0 192 0s192 85.961 192 192c0 77.413-26.97 99.031-172.268 309.67-9.535 13.774-29.93 13.773-39.464 0zM192 272c44.183 0 80-35.817 80-80s-35.817-80-80-80-80 35.817-80 80 35.817 80 80 80z" />
+                    </svg>
+                  </div>
+                  <span class="text-white">123 Business Ave, Suite 100</span>
+                </li>
+
+                <li class="flex justify-center items-center gap-1">
+                  <div>
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" class="size-4">
+                      <path fill="#ffffff"
+                        d="M160.2 25C152.3 6.1 131.7-3.9 112.1 1.4l-5.5 1.5c-64.6 17.6-119.8 80.2-103.7 156.4 37.1 175 174.8 312.7 349.8 349.8 76.3 16.2 138.8-39.1 156.4-103.7l1.5-5.5c5.4-19.7-4.7-40.3-23.5-48.1l-97.3-40.5c-16.5-6.9-35.6-2.1-47 11.8l-38.6 47.2C233.9 335.4 177.3 277 144.8 205.3L189 169.3c13.9-11.3 18.6-30.4 11.8-47L160.2 25z" />
+                    </svg>
+                  </div>
+                  <span class="text-white">+1 (555) 123-4567</span>
+                </li>
+
+                <li class="flex justify-center items-center gap-1">
+                  <div>
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" class="size-4">
+                      <path fill="#ffffff"
+                        d="M48 64c-26.5 0-48 21.5-48 48 0 15.1 7.1 29.3 19.2 38.4l208 156c17.1 12.8 40.5 12.8 57.6 0l208-156c12.1-9.1 19.2-23.3 19.2-38.4 0-26.5-21.5-48-48-48L48 64zM0 196L0 384c0 35.3 28.7 64 64 64l384 0c35.3 0 64-28.7 64-64l0-188-198.4 148.8c-34.1 25.6-81.1 25.6-115.2 0L0 196z" />
+                    </svg>
+                  </div>
+                  <span class="text-white">info@zendigital.com</span>
+                </li>
+
+
+              </ul>
+            </nav>
+          </div>
+        </div>
+      </div>
+      <div class="w-full h-[.01rem] bg-gray mb-10 mt-14 "></div>
+      <p class=" text-center text-[1.2rem]">&copy; 2025 Zen Digital. All rights reserved.</p>
+    </div>
+  </footer>
+  <script src="./index.js"></script>
+</body>
+
+</html>

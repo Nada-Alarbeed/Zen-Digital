@@ -1,0 +1,66 @@
+@import "tailwindcss";
+@theme{
+    --color-primary2:#f8f9fa;
+    --color-black2:#2d2d2d;
+    --color-gray:#ffffff1a;
+    --color-purple:#8338ec;
+    /* bg+text */
+    --color-blue:#3a86ff;
+    --color-blue2:#2667cc;
+    --color-primary:#ffffff;
+    --color-gray2:#6c757d;
+    --color-black:#212529;
+    --color-light-gray: #e9ecef;
+
+    /* text-color */
+        --color--pink:#ff006e;
+        --color-dark:#000000;
+        --color-gray3:#94a3b8;
+        --color-gray-w:#cbd5e1;
+        
+}
+.center-container
+{
+    @apply container mx-auto px-5 md:w-[82%] sm:w-[90%] ;
+}
+
+
+.btn{
+   @apply  text-white text-[1rem] font-medium px-7 py-3 inline-block rounded-[.3rem] ;
+}
+.btn-Portfolio{
+   @apply  text-white text-[.9rem] font-medium px-6 py-2 inline-block rounded-[.3rem] ;
+
+}
+.style-border{
+  @apply  py-8  px-3 lg:h-72 md:h-auto sm:h-auto w-fit rounded-2xl overflow-hidden;
+}
+.style-border-services{
+  @apply bg-white rounded-lg overflow-hidden shadow-lg duration-300 hover:-translate-y-5 ;
+}
+
+
+.label:focus{
+    @apply outline-none border-blue shadow-sm shadow-blue ;
+}
+
+.footer-grid {
+    grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+}
+
+.top-btn.active {
+    opacity: 1;
+}
+
+.slide {
+    display: none;
+}
+
+.slide.active {
+    display: flex; 
+    scale: 1;
+}
+
+.dot.active div {
+    background-color: #3a86ff; 
+}
